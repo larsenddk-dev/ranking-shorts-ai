@@ -1,0 +1,11 @@
+{
+  "title": ["RANKING THE BEST", "YOUR TOPIC"],
+  "accent": [60, 230, 110],
+  "slots": 4,
+  "output": "video.mp4",
+  "clips": [
+    { "file": "clips/clip_a.mp4", "start": 1.5, "length": 3.5, "rank": 4, "label": "Label A" },
+    { "file": "clips/clip_b.mp4", "start": 1.0, "length": 4.0, "rank": 2, "label": "Label B" },
+    { "file": "clips/clip_c.mp4", "start": 2.0, "length": 3.5, "rank": 1, "label": "Label C" }
+  ]
+}
